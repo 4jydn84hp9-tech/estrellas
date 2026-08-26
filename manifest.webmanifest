@@ -1,0 +1,13 @@
+{
+  "name":"Estrellas ⭐",
+  "short_name":"Estrellas",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#fbf8fc",
+  "theme_color":"#fbf8fc",
+  "orientation":"portrait",
+  "icons":[
+    {"src":"icons/icon-180.png","sizes":"180x180","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
